@@ -1,0 +1,14 @@
+[
+ {"q": "I wanna live in the dorms next year, what do I do?", "pages": ["how-to-apply-for-housing"], "facts": [["housing portal"]]},
+ {"q": "what's it gonna cost me to keep my car at school all year if I commute", "pages": ["parking-permit"], "facts": [["505"]]},
+ {"q": "im international, am I allowed to get a job at some restaurant in town?", "pages": ["f1-off-campus-employment"], "facts": [["authorization", "approval"]]},
+ {"q": "after I graduate how long can I stay and work on my student visa?", "pages": ["optional-practical-training"], "facts": [["12 months"]]},
+ {"q": "the class I need is full, is there any way to get in?", "pages": ["wait-list"], "facts": [["wait list", "waitlist", "wait-list"]]},
+ {"q": "when do I have to pay my bill for fall?", "pages": ["important-dates", "tuition"], "facts": [["August 17"]]},
+ {"q": "I'm sick, is the clinic open on Saturday?", "pages": ["campus-health"], "facts": [["closed", "no"]]},
+ {"q": "who do I call if I have an immigration emergency at midnight?", "pages": ["isss"], "facts": [["285-3943", "234-9105"]]},
+ {"q": "how do I get money for college from the government?", "pages": ["financial-aid", "fafsa"], "facts": [["FAFSA"]]},
+ {"q": "can my wife and kid live with me in campus housing?", "pages": ["family-housing"], "facts": [["family", "South Village"]]},
+ {"q": "what do I have to do to get my diploma?", "pages": ["graduation"], "facts": [["graduation application", "apply for graduation", "apply to graduate", "file"]]},
+ {"q": "when is the pool party at the president's house?", "pages": [], "facts": null}
+]

@@ -1,0 +1,124 @@
+{
+  "summary": {
+    "model": "qwen3:4b",
+    "questions": 12,
+    "correct": 6,
+    "wrong": 1,
+    "missed": 5,
+    "made_up": 0,
+    "error": 0,
+    "search_found_page": "7/11",
+    "median_seconds": 10.2
+  },
+  "rows": [
+    {
+      "question": "I wanna live in the dorms next year, what do I do?",
+      "verdict": "correct",
+      "found_page": false,
+      "seconds": 19.8,
+      "answer": "Log into the Housing Portal to apply for housing. Campus Living Communities (CLCs) include options for first-year students and sophomores.",
+      "sources": [
+        "https://in.nau.edu/campus-living/clcommunities/"
+      ]
+    },
+    {
+      "question": "what's it gonna cost me to keep my car at school all year if I commute",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 16.8,
+      "answer": "Commuter parking permit for full academic year: $505",
+      "sources": [
+        "https://nau.edu/fees/parking-permit/"
+      ]
+    },
+    {
+      "question": "im international, am I allowed to get a job at some restaurant in town?",
+      "verdict": "missed",
+      "found_page": false,
+      "seconds": 10.2,
+      "answer": "I don't know. The NAU pages I searched don't answer that.",
+      "sources": []
+    },
+    {
+      "question": "after I graduate how long can I stay and work on my student visa?",
+      "verdict": "missed",
+      "found_page": false,
+      "seconds": 6.3,
+      "answer": "I don't know. The NAU pages I searched don't answer that.",
+      "sources": []
+    },
+    {
+      "question": "the class I need is full, is there any way to get in?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 9.9,
+      "answer": "Yes, if the class is full but has a wait list open (shown by a yellow triangle icon), students can join the wait list. They will be auto-enrolled if a seat becomes available. Wait lists are active when the class shows 0 seats open in Class Search.",
+      "sources": [
+        "https://in.nau.edu/registrar/class-wait-list-faq/"
+      ]
+    },
+    {
+      "question": "when do I have to pay my bill for fall?",
+      "verdict": "missed",
+      "found_page": true,
+      "seconds": 9.6,
+      "answer": "I don't know. The NAU pages I searched don't answer that.",
+      "sources": []
+    },
+    {
+      "question": "I'm sick, is the clinic open on Saturday?",
+      "verdict": "missed",
+      "found_page": true,
+      "seconds": 13.6,
+      "answer": "I don't know. The NAU pages I searched don't answer that.",
+      "sources": []
+    },
+    {
+      "question": "who do I call if I have an immigration emergency at midnight?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 8.5,
+      "answer": "Call the non-medical emergency line: 1-800-285-3943 (24/7).",
+      "sources": [
+        "https://in.nau.edu/isss/immigration-documents/"
+      ]
+    },
+    {
+      "question": "how do I get money for college from the government?",
+      "verdict": "wrong",
+      "found_page": true,
+      "seconds": 8.3,
+      "answer": "Government money for college comes through federal grants (which don't need repayment) and federal loans (which require repayment with interest).",
+      "sources": [
+        "https://in.nau.edu/office-scholarships-financial-aid/types-aid/"
+      ]
+    },
+    {
+      "question": "can my wife and kid live with me in campus housing?",
+      "verdict": "missed",
+      "found_page": false,
+      "seconds": 19.8,
+      "answer": "I don't know. The NAU pages I searched don't answer that.",
+      "sources": []
+    },
+    {
+      "question": "what do I have to do to get my diploma?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 13.6,
+      "answer": "Apply for graduation (which requires your degree to post with an award date in LOUIE). This incurs a fee charged to your LOUIE account. Your diploma is mailed 4-6 weeks after term ends to your 'Diploma' address in LOUIE Student Center.",
+      "sources": [
+        "https://in.nau.edu/registrar/your-diploma/",
+        "https://in.nau.edu/registrar/graduation-steps/"
+      ]
+    },
+    {
+      "question": "when is the pool party at the president's house?",
+      "verdict": "correct",
+      "found_page": null,
+      "seconds": 8.1,
+      "answer": "I don't know. The NAU pages I searched don't answer that.",
+      "sources": []
+    }
+  ]
+}

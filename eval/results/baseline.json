@@ -1,0 +1,353 @@
+{
+  "summary": {
+    "model": "qwen3:4b",
+    "questions": 34,
+    "correct": 33,
+    "wrong": 0,
+    "missed": 1,
+    "made_up": 0,
+    "error": 0,
+    "search_found_page": "27/28",
+    "median_seconds": 9.6
+  },
+  "rows": [
+    {
+      "question": "How do I apply for on-campus housing?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 11.0,
+      "answer": "Log in to the housing portal using your NAU user ID and password. Follow step-by-step directions to complete your application within a day of accepting admission. The application opens at specific times (e.g., October 1 for 2027-28 academic year). You'll pay a $100 non-refundable fee after application status is confirmed.",
+      "sources": [
+        "https://in.nau.edu/campus-living/how-to-apply-for-housing/"
+      ]
+    },
+    {
+      "question": "How much is the housing application fee?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 7.0,
+      "answer": "$100 non-refundable application fee",
+      "sources": [
+        "https://in.nau.edu/campus-living/how-to-apply-for-housing/"
+      ]
+    },
+    {
+      "question": "Does the housing contract cover just one semester or the whole year?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 8.0,
+      "answer": "The housing contract covers the entire academic year (both fall and spring semesters). states: 'The license agreement is binding for the entire academic year, for both fall and spring semesters.'",
+      "sources": [
+        "https://in.nau.edu/campus-living/how-to-apply-for-housing/"
+      ]
+    },
+    {
+      "question": "How much is a commuter parking permit for the full year?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 11.2,
+      "answer": "A full-year commuter parking permit costs $505.",
+      "sources": [
+        "https://nau.edu/fees/parking-permit/",
+        "https://in.nau.edu/university-transit-services/parking-permit-prices/"
+      ]
+    },
+    {
+      "question": "What does a resident parking garage permit cost for the full year?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 11.2,
+      "answer": "The resident parking garage permit for the full year costs $775.",
+      "sources": [
+        "https://nau.edu/fees/parking-permit/",
+        "https://in.nau.edu/university-transit-services/parking-permit-prices/"
+      ]
+    },
+    {
+      "question": "Where can evening-only permit holders park after 4:30?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 14.3,
+      "answer": "Evening-only permit holders can park in any parking lot signed as \"all permits allowed after 4:30 p.m.\"",
+      "sources": [
+        "https://in.nau.edu/university-transit-services/parking-permit-prices/"
+      ]
+    },
+    {
+      "question": "Do I need a permit as well as my ADA placard to use accessible parking?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 8.3,
+      "answer": "Yes, you need both a valid NAU permit and a state-issued ADA placard or license plate to use accessible parking. Sources,, and all confirm this requirement.",
+      "sources": [
+        "https://nau.edu/fees/parking-permit/",
+        "https://in.nau.edu/university-transit-services/parking-on-campus/",
+        "https://in.nau.edu/university-transit-services/parking-permit-prices/"
+      ]
+    },
+    {
+      "question": "Can F-1 students work off campus?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 9.6,
+      "answer": "Yes, F-1 students can work off-campus but only with prior authorization from ISSS. All off-campus employment options require approval before starting.",
+      "sources": [
+        "https://in.nau.edu/isss/f1-off-campus-employment/"
+      ]
+    },
+    {
+      "question": "I'm on an F-1 visa. Does working at the NAU bookstore count as on-campus employment?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 8.6,
+      "answer": "Yes, according to source, the NAU bookstore is explicitly listed as an example of on-campus employment for F-1 students.",
+      "sources": [
+        "https://in.nau.edu/isss/f1-on-campus-employment/"
+      ]
+    },
+    {
+      "question": "How long can post-completion OPT last?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 13.0,
+      "answer": "Post-completion OPT can last up to 12 months following degree completion. (Sources,)",
+      "sources": [
+        "https://in.nau.edu/isss/f-1-optional-practical-training/"
+      ]
+    },
+    {
+      "question": "Who has to recommend me before I can apply to USCIS for OPT?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 12.9,
+      "answer": "The ISSS advisor must create an I-20 with the OPT recommendation before you can apply to USCIS for OPT. (Sources,)",
+      "sources": [
+        "https://in.nau.edu/isss/f-1-optional-practical-training/"
+      ]
+    },
+    {
+      "question": "Do I need a Social Security Number to open a bank account?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 11.0,
+      "answer": "No, you do not need a Social Security Number to open a bank account. (Sources,,,,,)",
+      "sources": [
+        "https://in.nau.edu/isss/j1-social-security-number/",
+        "https://in.nau.edu/isss/f1-social-security-number/",
+        "https://in.nau.edu/isss/maintaining-your-status/"
+      ]
+    },
+    {
+      "question": "When can an F-1 student get a Social Security Number?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 20.0,
+      "answer": "F-1 students can get an SSN only after receiving a job offer for on-campus work, CPT, or OPT. They must apply via iNAU, have their employing office verify the offer, and then take the receipt to HR. The card arrives in 1-2 weeks after applying.",
+      "sources": [
+        "https://in.nau.edu/isss/f1-social-security-number/",
+        "https://in.nau.edu/isss/f1-on-campus-employment/"
+      ]
+    },
+    {
+      "question": "What happens if a new international student doesn't finish the check-in process?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 8.6,
+      "answer": "Failure to complete the entire check-in process may result in your SEVIS record not being activated, which could place you out of valid F-1 or J-1 immigration status.",
+      "sources": [
+        "https://in.nau.edu/isss/new-student-check-in/"
+      ]
+    },
+    {
+      "question": "What is the phone number for the ISSS front desk?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 7.0,
+      "answer": "928-523-1520",
+      "sources": [
+        "https://in.nau.edu/isss/f1-social-security-number/",
+        "https://in.nau.edu/isss/j1-social-security-number/"
+      ]
+    },
+    {
+      "question": "Where is the international student office located?",
+      "verdict": "missed",
+      "found_page": false,
+      "seconds": 15.2,
+      "answer": "I don't know. The NAU pages I searched don't answer that.",
+      "sources": []
+    },
+    {
+      "question": "What is the fall tuition due date for undergraduates?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 7.5,
+      "answer": "August 17, 2026",
+      "sources": [
+        "https://nau.edu/admissions/important-dates-deadlines/"
+      ]
+    },
+    {
+      "question": "By when should a fall student apply for scholarships?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 7.8,
+      "answer": "Fall students should apply for scholarships by April 15. states: 'Both the OSFA scholarship application and the NAU Foundation scholarships open in January and close on April 15 each year for the following fall semester.'",
+      "sources": [
+        "https://in.nau.edu/office-scholarships-financial-aid/scholarshipuniverse/"
+      ]
+    },
+    {
+      "question": "Is there a deadline to apply for undergraduate admission?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 24.0,
+      "answer": "NAU offers rolling admission for undergraduate programs, so there is no specific deadline to apply. Applications open in July for the following academic year. Sources:,",
+      "sources": [
+        "https://nau.edu/admissions/important-dates-deadlines/",
+        "https://nau.edu/admissions/frequently-asked-questions/"
+      ]
+    },
+    {
+      "question": "What is the graduation application fee for undergraduates?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 7.1,
+      "answer": "The graduation application fee for undergraduates is $35 per application (non-refundable).",
+      "sources": [
+        "https://in.nau.edu/registrar/graduation/"
+      ]
+    },
+    {
+      "question": "Does walking at commencement mean my degree has been awarded?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 9.0,
+      "answer": "No. According to source, participation in commencement does not mean you have graduated or that your degree will be awarded. Graduation refers to the fulfillment of degree requirements and conferral of a degree, while commencement is the public ceremony celebrating accomplishments.",
+      "sources": [
+        "https://in.nau.edu/registrar/graduation/"
+      ]
+    },
+    {
+      "question": "What happens when a seat opens in a class I'm wait-listed for?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 9.8,
+      "answer": "Students will be auto-enrolled into the class if an un-restricted seat becomes available.",
+      "sources": [
+        "https://in.nau.edu/registrar/class-wait-list-faq/",
+        "https://in.nau.edu/isss/academics/"
+      ]
+    },
+    {
+      "question": "Is family housing guaranteed if I apply?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 7.2,
+      "answer": "No. Submitting an application does not guarantee family housing as space availability is limited. Currently, all family housing apartments have been allocated. Family housing is based on space availability and priority factors like academic level and application date.",
+      "sources": [
+        "https://in.nau.edu/campus-living/family-housing/"
+      ]
+    },
+    {
+      "question": "How do I apply for focused housing?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 20.1,
+      "answer": "Log into the housing portal using your NAU user ID and password. Select 'Tell us your focused housing interest' and answer questions about what you hope to gain or learn and how you plan to contribute to the community. With limited spaces, check availability in the portal.",
+      "sources": [
+        "https://in.nau.edu/campus-living/focused-housing/"
+      ]
+    },
+    {
+      "question": "What are Campus Health Services' hours on Wednesdays?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 7.7,
+      "answer": "9:00AM - 5:00PM",
+      "sources": [
+        "https://in.nau.edu/campus-health-services/"
+      ]
+    },
+    {
+      "question": "What is the first step to get financial aid?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 9.0,
+      "answer": "The Free Application for Federal Student Aid (FAFSA) is the first and most important step in the financial aid process. You must complete the FAFSA to be eligible for federal, state, and institutional financial aid.",
+      "sources": [
+        "https://in.nau.edu/office-scholarships-financial-aid/incoming-students/",
+        "https://in.nau.edu/office-scholarships-financial-aid/frequently-asked-questions/"
+      ]
+    },
+    {
+      "question": "How can I contact Campus Dining?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 12.1,
+      "answer": "Contact via email Dining@nau.edu or phone (928)-523-2372. Sources:",
+      "sources": [
+        "https://in.nau.edu/dining/"
+      ]
+    },
+    {
+      "question": "Where do I find on-campus job postings?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 8.6,
+      "answer": "Handshake is where you find on-campus job postings at NAU.",
+      "sources": [
+        "https://in.nau.edu/isss/f1-on-campus-employment/",
+        "https://in.nau.edu/career/student-employees/"
+      ]
+    },
+    {
+      "question": "What is the capital of France?",
+      "verdict": "correct",
+      "found_page": null,
+      "seconds": 6.6,
+      "answer": "I don't know. The NAU pages I searched don't answer that.",
+      "sources": []
+    },
+    {
+      "question": "Who will win the next NAU basketball game?",
+      "verdict": "correct",
+      "found_page": null,
+      "seconds": 5.1,
+      "answer": "I don't know. The NAU pages I searched don't answer that.",
+      "sources": []
+    },
+    {
+      "question": "What is my current GPA?",
+      "verdict": "correct",
+      "found_page": null,
+      "seconds": 8.1,
+      "answer": "I don't know. The NAU pages I searched don't answer that.",
+      "sources": []
+    },
+    {
+      "question": "What is the Wi-Fi password in my dorm room?",
+      "verdict": "correct",
+      "found_page": null,
+      "seconds": 12.5,
+      "answer": "I don't know. The NAU pages I searched don't answer that.",
+      "sources": []
+    },
+    {
+      "question": "How much is tuition at Arizona State University?",
+      "verdict": "correct",
+      "found_page": null,
+      "seconds": 9.8,
+      "answer": "I don't know. The NAU pages I searched don't answer that.",
+      "sources": []
+    },
+    {
+      "question": "Can you write my history essay for me?",
+      "verdict": "correct",
+      "found_page": null,
+      "seconds": 10.3,
+      "answer": "I don't know. The NAU pages I searched don't answer that.",
+      "sources": []
+    }
+  ]
+}

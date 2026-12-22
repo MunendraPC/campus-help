@@ -1,0 +1,9 @@
+.venv/
+.env
+.pgdata/
+__pycache__/
+.pytest_cache/
+*.log
+STUDY_GUIDE.md
+web/node_modules/
+web/dist/

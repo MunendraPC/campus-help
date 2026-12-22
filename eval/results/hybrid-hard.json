@@ -1,0 +1,133 @@
+{
+  "summary": {
+    "model": "qwen3:4b",
+    "questions": 12,
+    "correct": 8,
+    "wrong": 2,
+    "missed": 2,
+    "made_up": 0,
+    "error": 0,
+    "search_found_page": "8/11",
+    "median_seconds": 10.3
+  },
+  "rows": [
+    {
+      "question": "I wanna live in the dorms next year, what do I do?",
+      "verdict": "wrong",
+      "found_page": true,
+      "seconds": 18.0,
+      "answer": "Apply for housing through NAU Campus Living starting January 2027. Complete the housing application and roommate questionnaire in the portal to select your room.",
+      "sources": [
+        "https://in.nau.edu/campus-living/how-to-apply-for-housing/"
+      ]
+    },
+    {
+      "question": "what's it gonna cost me to keep my car at school all year if I commute",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 7.4,
+      "answer": "The full-year commuter parking permit costs $505 (valid 8/15/26–8/14/27).",
+      "sources": [
+        "https://nau.edu/fees/parking-permit/",
+        "https://in.nau.edu/university-transit-services/parking-permit-prices/"
+      ]
+    },
+    {
+      "question": "im international, am I allowed to get a job at some restaurant in town?",
+      "verdict": "wrong",
+      "found_page": false,
+      "seconds": 12.7,
+      "answer": "No. F-1 international students can only work on-campus jobs (with NAU as employer) during semesters, limited to 20 hours/week. Town restaurants are off-campus and not considered on-campus employment per ISSS guidelines. You must confirm if the restaurant is a NAU contractor (e.g., Sodexo) to qualify.",
+      "sources": [
+        "https://in.nau.edu/career/on-campus-employers/",
+        "https://in.nau.edu/isss/f1-on-campus-employment/"
+      ]
+    },
+    {
+      "question": "after I graduate how long can I stay and work on my student visa?",
+      "verdict": "missed",
+      "found_page": false,
+      "seconds": 22.4,
+      "answer": "I don't know. The NAU pages I searched don't answer that.",
+      "sources": []
+    },
+    {
+      "question": "the class I need is full, is there any way to get in?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 10.3,
+      "answer": "Yes, students can join a waitlist for full classes. The waitlist auto-enrolls when seats open. To see waitlisted classes, use \"Open & Full w/Waitlist Open\" in Class Search with Show Open Classes Only unchecked. Waitlisted students are auto-enrolled if seats become available.",
+      "sources": [
+        "https://in.nau.edu/registrar/class-wait-list-faq/"
+      ]
+    },
+    {
+      "question": "when do I have to pay my bill for fall?",
+      "verdict": "missed",
+      "found_page": false,
+      "seconds": 7.7,
+      "answer": "I don't know. The NAU pages I searched don't answer that.",
+      "sources": []
+    },
+    {
+      "question": "I'm sick, is the clinic open on Saturday?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 8.7,
+      "answer": "No, the clinic is closed on Saturdays.",
+      "sources": [
+        "https://in.nau.edu/campus-health-services/medical-services/"
+      ]
+    },
+    {
+      "question": "who do I call if I have an immigration emergency at midnight?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 10.2,
+      "answer": "1-800-285-3943 (non-medical emergency line, 24/7)",
+      "sources": [
+        "https://in.nau.edu/isss/immigration-documents/"
+      ]
+    },
+    {
+      "question": "how do I get money for college from the government?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 17.8,
+      "answer": "Complete the Free Application for Federal Student Aid (FAFSA) and enter NAU code 0010802. This makes you eligible for federal grants (no repayment), Federal Work-Study (earned through campus jobs), and student loans. The FAFSA is the first and most important step to access federal, state, and institutional financial aid.",
+      "sources": [
+        "https://in.nau.edu/office-scholarships-financial-aid/frequently-asked-questions/",
+        "https://nau.edu/fees/"
+      ]
+    },
+    {
+      "question": "can my wife and kid live with me in campus housing?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 11.4,
+      "answer": "Yes, if your child is under 18 and total occupants (you + wife + child) do not exceed five. Family housing allows spouses and children under 18, with a maximum of five occupants total.",
+      "sources": [
+        "https://in.nau.edu/campus-living/family-housing/"
+      ]
+    },
+    {
+      "question": "what do I have to do to get my diploma?",
+      "verdict": "correct",
+      "found_page": true,
+      "seconds": 9.3,
+      "answer": "Apply for graduation (fee charged to LOUIE account). Ensure your degree posts with an award date in LOUIE. Check diploma address in LOUIE is correct. You'll receive your diploma 4-6 weeks after term ends.",
+      "sources": [
+        "https://in.nau.edu/registrar/your-diploma/",
+        "https://in.nau.edu/registrar/graduation-steps/"
+      ]
+    },
+    {
+      "question": "when is the pool party at the president's house?",
+      "verdict": "correct",
+      "found_page": null,
+      "seconds": 7.4,
+      "answer": "I don't know. The NAU pages I searched don't answer that.",
+      "sources": []
+    }
+  ]
+}
